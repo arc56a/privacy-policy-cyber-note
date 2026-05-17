@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية | Cyber Note</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #00c6ff;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 50px 0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin: 0;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        h2::before {
+            content: '';
+            width: 5px;
+            height: 25px;
+            background-color: var(--accent-color);
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        p {
+            color: var(--text-dim);
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .card { padding: 25px; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cyber Note</h1>
+            <p>سياسة الخصوصية وحماية البيانات</p>
+        </header>
+
+        <div class="card">
+            <section>
+                <h2>1. مقدمة</h2>
+                <p>نحن في Cyber Note نضع خصوصية المستخدم على رأس أولوياتنا. هذا المستند يوضح بشكل شفاف كيف يطلب التطبيق الوصول إلى بياناتك وكيفية حمايتها عند استخدام خدمة Google Drive.</p>
+            </section>
+
+            <section>
+                <h2>2. نطاق الوصول (Drive Scopes)</h2>
+                <p>يستخدم التطبيق نطاق الوصول "drive.file". هذا النطاق يمنح التطبيق صلاحية الوصول فقط إلى الملفات التي قام التطبيق نفسه بإنشائها أو التي يقوم المستخدم بفتحها بواسطته صراحةً. لا يمكن للتطبيق رؤية أو تعديل أو حذف أي ملفات أخرى في حسابك على Google Drive.</p>
+            </section>
+
+            <section>
+                <h2>3. تخزين ومعالجة البيانات</h2>
+                <p>لا يتم تخزين أي من بياناتك (الملاحظات، الصور، الفيديوهات) على خوادم تابعة لنا. جميع العمليات تتم محلياً على جهازك ويتم رفع الملفات مباشرة إلى مساحة التخزين السحابية الخاصة بك في Google Drive. أنت المالك الوحيد والتحكم الكامل ببياناتك يظل بين يديك.</p>
+            </section>
+
+            <section>
+                <h2>4. التشفير والأمن</h2>
+                <p>يوفر Cyber Note تقنيات تشفير اختيارية متقدمة للملاحظات. عند تفعيل التشفير، يتم تحويل المحتوى إلى شفرات غير قابلة للقراءة قبل رفعها للسحابة، مما يضمن أقصى درجات الخصوصية حتى ضد محاولات الوصول غير المصرح بها.</p>
+            </section>
+
+            <section>
+                <h2>5. مشاركة البيانات مع طرف ثالث</h2>
+                <p>نحن نؤكد التزامنا التام بعدم بيع، تأجير، أو مشاركة أي معلومات أو ملفات تخص المستخدم مع أي جهة خارجية تحت أي ظرف من الظروف.</p>
+            </section>
+
+            <section>
+                <h2>6. التغييرات في سياسة الخصوصية</h2>
+                <p>قد نقوم بتحديث هذه السياسة من وقت لآخر لتعكس التغييرات في التطبيق أو القوانين المعمول بها. سيتم إخطار المستخدمين بأي تغييرات جوهرية عبر التطبيق.</p>
+            </section>
+        </div>
+
+        <footer>
+            &copy; 2026 Cyber Note - جميع الحقوق محفوظة.
+        </footer>
+    </div>
+</body>
+</html>
